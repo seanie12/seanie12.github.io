@@ -15,6 +15,19 @@
   {
     "year": 2026,
     "venue": "NeurIPS",
+    "title": "SAVE: Sparsity-Aware Influence Estimation for Vocabulary-Expanded LLMs",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://openreview.net/forum?id=TKPDoEpPd9"
+      }
+    ],
+    "topic": "Data Selection",
+    "summary": "SAVE estimates which training examples will help a language model learn to use newly added tokens and selects those examples for fine-tuning."
+  },
+  {
+    "year": 2026,
+    "venue": "NeurIPS",
     "title": "ThinkSafe: Self-Generated Safety Alignment for Reasoning Models",
     "links": [
       {
