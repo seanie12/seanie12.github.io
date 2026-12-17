@@ -15,19 +15,6 @@
   {
     "year": 2026,
     "venue": "NeurIPS",
-    "title": "SAVE: Sparsity-Aware Influence Estimation for Vocabulary-Expanded LLMs",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://openreview.net/forum?id=TKPDoEpPd9"
-      }
-    ],
-    "topic": "Data Selection",
-    "summary": "SAVE estimates which training examples will help a language model learn to use newly added tokens and selects those examples for fine-tuning."
-  },
-  {
-    "year": 2026,
-    "venue": "NeurIPS",
     "title": "ThinkSafe: Self-Generated Safety Alignment for Reasoning Models",
     "links": [
       {
@@ -58,6 +45,19 @@
     ],
     "topic": "Contextual Privacy",
     "summary": "SelfCI improves context-appropriate disclosure by training models to retain information needed for the task and withhold information inappropriate to share."
+  },
+  {
+    "year": 2026,
+    "venue": "NeurIPS",
+    "title": "SAVE: Sparsity-Aware Influence Estimation for Vocabulary-Expanded LLMs",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://openreview.net/forum?id=TKPDoEpPd9"
+      }
+    ],
+    "topic": "Data Selection",
+    "summary": "SAVE estimates which training examples will help a language model learn to use newly added tokens and selects those examples for fine-tuning."
   },
   {
     "year": 2026,
